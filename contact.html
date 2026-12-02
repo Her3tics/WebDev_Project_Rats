@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - Wheels on Fire</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h3 class="logo">WHEELS ON FIRE</h3>
+    <div class="nav_buttons">
+      <a href="index.html">HOME</a> |
+      <a href="about.html">ABOUT</a> |
+      <a href="contact.html">CONTACT</a>
+    </div>
+  </header>
+
+  <main>
+    <h3>Contact Us</h3>
+
+    <form action="#" method="post" onsubmit="return validateForm()">
+      <label for="first-name">First Name:</label><br>
+      <input type="text" id="first-name" name="first_name" placeholder="Enter first name"><br><br>
+
+      <label for="last-name">Last Name:</label><br>
+      <input type="text" id="last-name" name="last_name" placeholder="Enter last name"><br><br>
+
+      <label for="email">Email Address:</label><br>
+      <input type="text" id="email" name="email" placeholder="Enter email address"><br><br>
+
+      <label for="reason">Reason for Inquiry:</label><br>
+      <select id="reason" name="reason">
+        <option value="general">general</option>
+        <option value="feedback">feedback</option>
+        <option value="technical support">technical support</option>
+      </select><br><br>
+
+      <textarea id="message" name="message" rows="4" cols="30" placeholder="Write your message here"></textarea><br><br>
+
+      <input type="submit" value="Submit">
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
